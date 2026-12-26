@@ -35,6 +35,7 @@ check_link "$HOME_DIR/.tmux.conf" "$ROOT_DIR/config/tmux/tmux.conf"
 check_link "$HOME_DIR/.config/zsh" "$ROOT_DIR/config/zsh"
 check_link "$HOME_DIR/.zshrc" "$ROOT_DIR/config/zsh/.zshrc"
 check_link "$HOME_DIR/.zshenv" "$ROOT_DIR/config/zsh/.zshenv"
+check_link "$HOME_DIR/.config/starship.toml" "$ROOT_DIR/config/starship.toml"
 
 for file in \
   "$ROOT_DIR/config/hypr/hyprland.conf" \
@@ -48,7 +49,7 @@ do
   ok "$file exists"
 done
 
-for cmd in zsh tmux nvim kitty; do
+for cmd in zsh tmux nvim kitty starship zoxide; do
   if command -v "$cmd" >/dev/null 2>&1; then
     ok "found $cmd"
   else

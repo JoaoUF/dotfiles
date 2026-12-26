@@ -25,6 +25,7 @@ Keep the repo small and testable in a VM first.
 - shell: zsh
 - install flow: symlink configs into your home directory
 - visual style: Rose Pine
+- prompt: starship
 
 ## Stack map
 

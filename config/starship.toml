@@ -1,0 +1,32 @@
+add_newline = false
+
+format = "[$username]($username)[$hostname]($hostname)[$directory]($directory)[$git_branch]($git_branch)[$git_status]($git_status)[$character]($character)"
+
+[username]
+show_always = true
+style_user = "fg:#c4a7e7"
+style_root = "fg:#eb6f92"
+format = "[$user]($style)@"
+
+[hostname]
+ssh_only = false
+style = "fg:#9ccfd8"
+format = "[$hostname]($style):"
+
+[directory]
+style = "fg:#e0def4"
+format = "[$path]($style)"
+truncation_length = 3
+truncate_to_repo = false
+
+[git_branch]
+style = "fg:#c4a7e7"
+format = " on [$branch]($style)"
+
+[git_status]
+style = "fg:#f6c177"
+format = " [$all_status$ahead_behind]($style)"
+
+[character]
+success_symbol = "[❯](fg:#9ccfd8)"
+error_symbol = "[❯](fg:#eb6f92)"

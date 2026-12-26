@@ -19,11 +19,13 @@ neovim
 tmux
 kitty
 bat
+starship
+zoxide
 
-# Optional Zsh extras for later
-# zsh-autosuggestions
-# zsh-syntax-highlighting
-# zsh-completions
+# Zsh quality-of-life packages
+zsh-autosuggestions
+zsh-syntax-highlighting
+zsh-completions
 
 # Optional later-stage packages (keep commented for the first VM pass)
 # hyprland

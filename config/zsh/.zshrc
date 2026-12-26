@@ -27,13 +27,6 @@ bindkey -e
 
 autoload -U colors && colors
 
-autoload -Uz vcs_info
-zstyle ':vcs_info:*' enable git
-zstyle ':vcs_info:git:*' formats ' on %F{#c4a7e7}%b%f'
-zstyle ':vcs_info:git:*' actionformats ' on %F{#f6c177}%b%f|%a'
-
-precmd() { vcs_info }
-
 function _source_if_exists() {
   local file
   for file in "$@"; do
@@ -61,6 +54,10 @@ _source_if_exists \
   /usr/share/fzf/completion.zsh \
   /usr/share/fzf/shell/completion.zsh
 
+_source_if_exists \
+  /usr/share/zsh/site-functions/_zsh_completions \
+  /usr/share/zsh-completions/zsh-completions.zsh
+
 if command -v zoxide >/dev/null 2>&1; then
   eval "$(zoxide init zsh)"
 fi
@@ -68,8 +65,10 @@ fi
 if command -v starship >/dev/null 2>&1; then
   eval "$(starship init zsh)"
 else
-  PROMPT='%F{#c4a7e7}%n@%m%f:%F{#9ccfd8}%~%f${vcs_info_msg_0_} %# '
+  PROMPT='%F{#c4a7e7}%n@%m%f:%F{#9ccfd8}%~%f %# '
 fi
+
+export STARSHIP_CONFIG="$HOME/.config/starship.toml"
 
 alias ll='ls -alF'
 alias la='ls -A'
