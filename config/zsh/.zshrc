@@ -70,8 +70,8 @@ fi
 
 export STARSHIP_CONFIG="$HOME/.config/starship.toml"
 
-if [[ -o interactive ]] && command -v neofetch >/dev/null 2>&1 && [[ -z "${TMUX:-}" ]]; then
-  neofetch
+if [[ -o interactive ]] && command -v fastfetch >/dev/null 2>&1 && [[ -z "${TMUX:-}" ]]; then
+  fastfetch
 fi
 
 alias ll='ls -alF'

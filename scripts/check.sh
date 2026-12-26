@@ -36,7 +36,7 @@ check_link "$HOME_DIR/.config/zsh" "$ROOT_DIR/config/zsh"
 check_link "$HOME_DIR/.zshrc" "$ROOT_DIR/config/zsh/.zshrc"
 check_link "$HOME_DIR/.zshenv" "$ROOT_DIR/config/zsh/.zshenv"
 check_link "$HOME_DIR/.config/starship.toml" "$ROOT_DIR/config/starship.toml"
-check_link "$HOME_DIR/.config/neofetch" "$ROOT_DIR/config/neofetch"
+check_link "$HOME_DIR/.config/fastfetch" "$ROOT_DIR/config/fastfetch"
 
 for file in \
   "$ROOT_DIR/config/hypr/hyprland.conf" \
@@ -45,13 +45,13 @@ for file in \
   "$ROOT_DIR/config/tmux/tmux.conf" \
   "$ROOT_DIR/config/zsh/.zshrc" \
   "$ROOT_DIR/config/zsh/.zshenv" \
-  "$ROOT_DIR/config/neofetch/config.conf"
+  "$ROOT_DIR/config/fastfetch/config.jsonc"
 do
   [[ -s "$file" ]] || fail "$file is missing or empty"
   ok "$file exists"
 done
 
-for cmd in zsh tmux nvim kitty starship zoxide neofetch; do
+for cmd in zsh tmux nvim kitty starship zoxide fastfetch; do
   if command -v "$cmd" >/dev/null 2>&1; then
     ok "found $cmd"
   else

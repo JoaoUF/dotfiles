@@ -27,8 +27,29 @@ else
   SUDO=()
 fi
 
+available_packages=()
+missing_packages=()
+
+for pkg in "${packages[@]}"; do
+  candidate="$(apt-cache policy "$pkg" 2>/dev/null | awk -F': ' '/Candidate:/ {print $2; exit}')"
+  if [[ -n "$candidate" && "$candidate" != "(none)" ]]; then
+    available_packages+=("$pkg")
+  else
+    missing_packages+=("$pkg")
+  fi
+done
+
+if [[ ${#missing_packages[@]} -gt 0 ]]; then
+  echo "Skipping unavailable apt packages: ${missing_packages[*]}"
+fi
+
+if [[ ${#available_packages[@]} -eq 0 ]]; then
+  echo "No available apt packages to install from $APT_FILE"
+  exit 0
+fi
+
 echo "Updating apt metadata..."
 "${SUDO[@]}" apt-get update
 
-echo "Installing core packages: ${packages[*]}"
-"${SUDO[@]}" apt-get install -y "${packages[@]}"
+echo "Installing core packages: ${available_packages[*]}"
+"${SUDO[@]}" apt-get install -y "${available_packages[@]}"

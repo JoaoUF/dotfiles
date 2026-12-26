@@ -26,7 +26,7 @@ Keep the repo small and testable in a VM first.
 - install flow: symlink configs into your home directory
 - visual style: Rose Pine
 - prompt: starship
-- system info: neofetch
+- system info: fastfetch
 
 ## Stack map
 
@@ -41,3 +41,4 @@ See [`docs/stack.md`](docs/stack.md) for a one-page overview of how the layers f
 This installs the core apt packages, links the configs, and then runs a lightweight verification check.
 
 It also tries to set Zsh as your default login shell, so new terminals open Zsh automatically.
+Packages unavailable in Ubuntu's configured repositories are skipped with a warning.

@@ -12,7 +12,7 @@ fzf
 ripgrep
 fd-find
 tree
-neofetch
+fastfetch
 
 # Editor / terminal layer
 zsh
@@ -27,6 +27,9 @@ zoxide
 zsh-autosuggestions
 zsh-syntax-highlighting
 zsh-completions
+
+# Note: some Ubuntu releases may not ship fastfetch or zsh-completions
+# in the enabled apt repositories. The installer will skip anything unavailable.
 
 # Optional later-stage packages (keep commented for the first VM pass)
 # hyprland
