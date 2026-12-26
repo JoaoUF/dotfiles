@@ -27,6 +27,13 @@ else
   SUDO=()
 fi
 
+if command -v add-apt-repository >/dev/null 2>&1; then
+  if ! grep -Rqs '^deb .* universe' /etc/apt/sources.list /etc/apt/sources.list.d 2>/dev/null; then
+    echo "Enabling Ubuntu universe repository..."
+    "${SUDO[@]}" add-apt-repository -y universe
+  fi
+fi
+
 available_packages=()
 missing_packages=()
 
