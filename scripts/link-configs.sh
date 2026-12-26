@@ -30,5 +30,9 @@ link_file "$ROOT_DIR/config/zsh/.zshrc" "$HOME_DIR/.zshrc"
 link_file "$ROOT_DIR/config/zsh/.zshenv" "$HOME_DIR/.zshenv"
 link_file "$ROOT_DIR/config/starship.toml" "$HOME_DIR/.config/starship.toml"
 link_dir "$ROOT_DIR/config/fastfetch" "$HOME_DIR/.config/fastfetch"
+link_file "$ROOT_DIR/config/hypr/hyprpaper.conf" "$HOME_DIR/.config/hypr/hyprpaper.conf"
+
+mkdir -p "$HOME_DIR/Pictures/Wallpapers"
+cp -f "$ROOT_DIR/assets/wallpapers/wind-rises.png" "$HOME_DIR/Pictures/Wallpapers/wind-rises.png"
 
 echo "Linked config files into $HOME_DIR"

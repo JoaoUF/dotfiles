@@ -28,6 +28,7 @@ Keep the repo small and testable in a VM first.
 - visual style: Rose Pine
 - prompt: starship
 - system info: fastfetch
+- wallpaper: hyprpaper
 
 ## Stack map
 

@@ -26,6 +26,7 @@ zoxide
 # Desktop / Wayland layer
 hyprland
 hyprland-guiutils
+hyprpaper
 xdg-desktop-portal-hyprland
 xdg-desktop-portal-gtk
 wayland-protocols
