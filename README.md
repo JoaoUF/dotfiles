@@ -28,3 +28,11 @@ Keep the repo small and testable in a VM first.
 ## Stack map
 
 See [`docs/stack.md`](docs/stack.md) for a one-page overview of how the layers fit together.
+
+## First test loop
+
+```bash
+./scripts/setup.sh
+```
+
+This links the configs and then runs a lightweight verification check.
