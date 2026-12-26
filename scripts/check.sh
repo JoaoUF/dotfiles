@@ -56,4 +56,4 @@ for cmd in zsh tmux nvim kitty; do
   fi
 done
 
-echo "All checks passed."
+echo "Config checks passed."

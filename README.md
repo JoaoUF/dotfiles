@@ -35,4 +35,4 @@ See [`docs/stack.md`](docs/stack.md) for a one-page overview of how the layers f
 ./scripts/setup.sh
 ```
 
-This links the configs and then runs a lightweight verification check.
+This installs the core apt packages, links the configs, and then runs a lightweight verification check.
