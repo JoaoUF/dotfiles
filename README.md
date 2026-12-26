@@ -26,6 +26,7 @@ Keep the repo small and testable in a VM first.
 - install flow: symlink configs into your home directory
 - visual style: Rose Pine
 - prompt: starship
+- system info: neofetch
 
 ## Stack map
 

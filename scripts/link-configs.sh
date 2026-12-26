@@ -29,5 +29,6 @@ link_dir "$ROOT_DIR/config/zsh" "$HOME_DIR/.config/zsh"
 link_file "$ROOT_DIR/config/zsh/.zshrc" "$HOME_DIR/.zshrc"
 link_file "$ROOT_DIR/config/zsh/.zshenv" "$HOME_DIR/.zshenv"
 link_file "$ROOT_DIR/config/starship.toml" "$HOME_DIR/.config/starship.toml"
+link_dir "$ROOT_DIR/config/neofetch" "$HOME_DIR/.config/neofetch"
 
 echo "Linked config files into $HOME_DIR"

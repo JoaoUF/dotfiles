@@ -12,6 +12,7 @@ fzf
 ripgrep
 fd-find
 tree
+neofetch
 
 # Editor / terminal layer
 zsh
