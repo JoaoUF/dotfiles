@@ -23,6 +23,7 @@ Keep the repo small and testable in a VM first.
 - editor: Neovim
 - terminal multiplexer: tmux
 - shell: zsh
+- Wayland desktop: Hyprland
 - install flow: symlink configs into your home directory
 - visual style: Rose Pine
 - prompt: starship

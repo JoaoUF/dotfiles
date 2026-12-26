@@ -51,7 +51,7 @@ do
   ok "$file exists"
 done
 
-for cmd in zsh tmux nvim kitty starship zoxide fastfetch; do
+for cmd in zsh tmux nvim kitty starship zoxide fastfetch Hyprland; do
   if command -v "$cmd" >/dev/null 2>&1; then
     ok "found $cmd"
   else
