@@ -34,6 +34,9 @@ if command -v add-apt-repository >/dev/null 2>&1; then
   fi
 fi
 
+echo "Updating apt metadata..."
+"${SUDO[@]}" apt-get update
+
 available_packages=()
 missing_packages=()
 
@@ -54,9 +57,6 @@ if [[ ${#available_packages[@]} -eq 0 ]]; then
   echo "No available apt packages to install from $APT_FILE"
   exit 0
 fi
-
-echo "Updating apt metadata..."
-"${SUDO[@]}" apt-get update
 
 echo "Installing core packages: ${available_packages[*]}"
 "${SUDO[@]}" apt-get install -y "${available_packages[@]}"
