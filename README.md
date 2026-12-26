@@ -43,3 +43,13 @@ This installs the core apt packages, links the configs, and then runs a lightwei
 
 It also tries to set Zsh as your default login shell, so new terminals open Zsh automatically.
 Packages unavailable in Ubuntu's configured repositories are skipped with a warning.
+
+## Hyprland launch test
+
+From a TTY, run:
+
+```bash
+./scripts/start-hyprland.sh
+```
+
+It prints the log file path and keeps the output saved under `~/.local/state/dotfiles/hyprland/`.
