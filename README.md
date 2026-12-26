@@ -38,3 +38,5 @@ See [`docs/stack.md`](docs/stack.md) for a one-page overview of how the layers f
 ```
 
 This installs the core apt packages, links the configs, and then runs a lightweight verification check.
+
+It also tries to set Zsh as your default login shell, so new terminals open Zsh automatically.
