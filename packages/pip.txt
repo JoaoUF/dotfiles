@@ -1,0 +1,8 @@
+# Python packages installed with pip
+# Add one package per line.
+#
+# Useful in later stages
+pipx
+python-lsp-server
+ruff
+black

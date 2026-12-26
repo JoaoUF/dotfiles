@@ -1,0 +1,6 @@
+# Flatpak apps
+# Add one app ID per line.
+#
+# Optional GUI apps for a later stage
+# com.discordapp.Discord
+# com.visualstudio.code

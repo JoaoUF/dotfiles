@@ -1,0 +1,30 @@
+# dotfiles
+
+Starter layout for a fresh Ubuntu desktop/dev setup.
+
+This repo currently focuses on the **config layer** only: Hyprland, kitty,
+Neovim, tmux, Zsh, and the symlink flow that connects them.
+
+## Structure
+
+- `bootstrap/` - first-run system setup for Ubuntu
+- `config/` - app configs to symlink/copy into `~/.config`
+- `packages/` - package lists grouped by installer/source
+- `scripts/` - helper scripts for install/update/check flows
+
+## Current goal
+
+Keep the repo small and testable in a VM first.
+
+## First-stage focus
+
+- window manager: Hyprland
+- terminal: kitty
+- editor: Neovim
+- terminal multiplexer: tmux
+- shell: zsh
+- install flow: symlink configs into your home directory
+
+## Stack map
+
+See [`docs/stack.md`](docs/stack.md) for a one-page overview of how the layers fit together.

@@ -1,0 +1,36 @@
+# Ubuntu apt packages
+
+# Core CLI/base tools
+git
+curl
+wget
+ca-certificates
+gnupg
+build-essential
+pkg-config
+fzf
+ripgrep
+fd-find
+tree
+
+# Editor / terminal layer
+zsh
+neovim
+tmux
+kitty
+
+# Optional Zsh extras for later
+# zsh-autosuggestions
+# zsh-syntax-highlighting
+# zsh-completions
+
+# Optional later-stage packages (keep commented for the first VM pass)
+# hyprland
+# waybar
+# swaync
+# rofi
+# flatpak
+# docker.io
+# docker-compose-plugin
+# code
+# discord
