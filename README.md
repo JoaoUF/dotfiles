@@ -24,6 +24,7 @@ Keep the repo small and testable in a VM first.
 - terminal multiplexer: tmux
 - shell: zsh
 - install flow: symlink configs into your home directory
+- visual style: Rose Pine
 
 ## Stack map
 

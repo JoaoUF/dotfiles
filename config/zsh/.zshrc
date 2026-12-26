@@ -27,6 +27,13 @@ bindkey -e
 
 autoload -U colors && colors
 
+autoload -Uz vcs_info
+zstyle ':vcs_info:*' enable git
+zstyle ':vcs_info:git:*' formats ' on %F{#c4a7e7}%b%f'
+zstyle ':vcs_info:git:*' actionformats ' on %F{#f6c177}%b%f|%a'
+
+precmd() { vcs_info }
+
 function _source_if_exists() {
   local file
   for file in "$@"; do
@@ -61,7 +68,7 @@ fi
 if command -v starship >/dev/null 2>&1; then
   eval "$(starship init zsh)"
 else
-  PROMPT='%F{cyan}%n@%m%f:%F{blue}%~%f %# '
+  PROMPT='%F{#c4a7e7}%n@%m%f:%F{#9ccfd8}%~%f${vcs_info_msg_0_} %# '
 fi
 
 alias ll='ls -alF'
@@ -69,6 +76,8 @@ alias la='ls -A'
 alias l='ls -CF'
 alias ..='cd ..'
 alias ...='cd ../..'
+
+alias cat='batcat'
 
 alias gs='git status'
 alias ga='git add'

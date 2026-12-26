@@ -18,6 +18,7 @@ zsh
 neovim
 tmux
 kitty
+bat
 
 # Optional Zsh extras for later
 # zsh-autosuggestions
